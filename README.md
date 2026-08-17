@@ -1,4 +1,4 @@
-# Meditatr IOS App
+# Meditatr Flutter IOS App
 This is an IOS application created by me during summer 2025. This is the Flutter version of the App with UI changes. [Here](https://github.com/yzFrankli/meditatrApp) is the Swift version.
 
 ## About
